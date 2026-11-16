@@ -1,0 +1,11 @@
+[toolchain]
+channel = "1.100.1"
+profile = "default"
+components = [
+  "rust-src",
+  "rustfmt",
+  "rust-analyzer",
+  "clippy",
+  "cargo",
+]
+targets = []
